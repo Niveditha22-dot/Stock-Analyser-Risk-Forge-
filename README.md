@@ -42,7 +42,7 @@ You should see something like `Python 3.11.9`. If you see an error, restart your
 
 **Option A — If you have Git installed:**
 ```
-git clone (https://github.com/Niveditha22-dot/Stock-Analyser-Risk-Forge-)
+git clone https://github.com/Niveditha22-dot/Stock-Analyser-Risk-Forge-
 cd mini-project-RF
 ```
 
